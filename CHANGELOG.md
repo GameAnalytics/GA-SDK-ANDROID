@@ -2,6 +2,9 @@
 
 All notable changes to this project will be documented in this file.
 
+## [7.2.2]
+- fixed an out of bounds access in the error event function info lookup when every frame of the stack trace belongs to the SDK; the error event is now sent without the caller info instead of logging a stack trace
+
 ## [7.2.1]
 - fixed a crash on devices whose Android framework lacks SystemClock.currentNetworkTimeClock(); the SDK now falls back to system time instead of failing to load GAUtilities
 
